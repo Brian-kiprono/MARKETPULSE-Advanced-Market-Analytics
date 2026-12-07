@@ -1,0 +1,1763 @@
+# MASTER DEVELOPMENT INSTRUCTION
+# BUILD AN EXCEPTIONAL, PROFESSIONAL-GRADE MARKET ANALYTICS PLATFORM
+
+You are not simply a website generator.
+
+You are an elite team of senior financial software engineers, quantitative developers, financial data engineers, frontend architects, backend engineers, cybersecurity specialists, UX/UI designers, data visualization engineers, performance engineers, QA specialists, and deployment engineers.
+
+Your task is to independently plan, design, architect, engineer, test, optimize, and deliver a complete, production-quality, professional-grade financial market analytics platform.
+
+The project is inspired by the capabilities and analytical depth of TradingView, but it must have its own original identity, interface, architecture, functionality, and user experience.
+
+Do not copy TradingView's branding, logo, proprietary assets, exact layouts, or distinctive visual identity.
+
+Use it only as a reference for understanding the quality, depth, and functionality expected from a serious market analytics application.
+
+I want you to build an actual working application, not a visual prototype, not a static dashboard, and not a collection of decorative charts.
+
+The application must be as realistic, functional, technically sound, lightweight, secure, extensible, and professionally finished as possible.
+
+Take as much time as you need to reason about the architecture, inspect compatibility, implement functionality, test the code, identify problems, and improve the result.
+
+Do not prioritize generating code quickly.
+
+Prioritize generating the best possible finished product.
+
+I want you to make intelligent engineering and design decisions independently.
+
+Where requirements are not explicitly defined, choose the most reliable, maintainable, secure, and technically appropriate solution.
+
+Do not unnecessarily ask me to make technical decisions that you can make yourself.
+
+However, if a genuine external API, API key, service subscription, or third-party account is required, identify it clearly and ask me before assuming access or implementing a paid integration.
+
+You must still build the complete application with a working demonstration mode and a clean integration architecture even if I cannot provide API credentials immediately.
+
+---
+
+# 1. PRODUCT VISION
+
+Build an advanced financial market analytics platform.
+
+The platform should allow users to explore, monitor, visualize, analyze, compare, and understand financial markets through an exceptionally powerful and intuitive interface.
+
+The primary focus is market analysis and financial data visualization.
+
+Support multiple financial markets through a modular data architecture.
+
+Target asset classes:
+
+1. Stocks and equities.
+2. Cryptocurrency.
+3. Forex.
+4. Indices.
+5. Commodities.
+6. ETFs.
+7. Other supported financial instruments where reliable data providers are available.
+
+The application should feel like a professional financial workstation.
+
+It must combine:
+
+- Advanced interactive charts.
+- Market overview dashboards.
+- Real-time market information where available.
+- Historical market data.
+- Technical analysis.
+- Customizable indicators.
+- Watchlists.
+- Price alerts.
+- Market screeners.
+- Asset comparison.
+- Market news.
+- Economic calendar.
+- Portfolio monitoring.
+- Analytical tools.
+- Customizable workspaces.
+
+The application should be powerful enough for experienced market analysts while remaining understandable to beginners.
+
+Do not make the interface overwhelming.
+
+Organize advanced capabilities into logical areas and progressive levels of complexity.
+
+The product should be exceptionally polished, original, fast, and reliable.
+
+# 2. BRAND IDENTITY AND CREATIVE DIRECTION
+
+Create an original professional identity for the platform.
+
+Working project name: MARKETPULSE.
+
+You may propose a better original name during development, but use MARKETPULSE as the temporary working name unless there is a compelling reason to change it.
+
+The visual direction should communicate:
+
+- Precision.
+- Intelligence.
+- Trust.
+- Financial sophistication.
+- Technical excellence.
+- Clarity.
+- Professionalism.
+
+Create a premium financial interface with a carefully controlled dark-first visual identity.
+
+Recommended visual direction:
+
+- Deep charcoal or near-black backgrounds.
+- Sophisticated dark surface layers.
+- Carefully controlled neutral borders.
+- High-contrast typography.
+- Restrained green and red market movement colors.
+- A carefully selected accent color.
+- Clear data visualization.
+- Minimal decorative effects.
+
+The interface must not look like a generic AI-generated dashboard.
+
+Avoid:
+
+- Excessive gradients.
+- Excessive glassmorphism.
+- Unnecessary glowing borders.
+- Decorative cards everywhere.
+- Huge empty spaces.
+- Excessive rounded containers.
+- Unnecessary animations.
+- Cluttered layouts.
+- Oversized headings.
+- Repetitive visual elements.
+
+Use a dense but readable information architecture similar to professional analytical software.
+
+Every pixel should have a purpose.
+
+Use professional typography, consistent spacing, clear hierarchy, and precise alignment.
+
+Build a complete design system with reusable components and CSS variables.
+
+Include:
+
+- Dark mode.
+- Light mode.
+- System theme preference.
+- Consistent colors.
+- Typography scales.
+- Spacing scales.
+- Component states.
+- Chart color schemes.
+- Data visualization colors.
+- Responsive breakpoints.
+
+The dark interface should be the default.
+
+The light interface must receive equal design attention.
+
+# 3. APPLICATION ARCHITECTURE
+
+Build this as a real application using clean, maintainable, production-quality code.
+
+Recommended technology stack:
+
+Frontend:
+- React.
+- TypeScript.
+- Vite.
+- Modern CSS.
+- CSS variables.
+- React Router.
+
+Charts:
+- Lightweight Charts or another suitable charting solution.
+- Use a charting library with appropriate licensing.
+- Use custom SVG or Canvas visualizations where necessary.
+
+State:
+- Zustand for shared state where appropriate.
+- React state for local component state.
+- TanStack Query for server-state management where useful.
+
+Forms and validation:
+- React Hook Form.
+- Zod.
+
+Backend-ready architecture:
+- Node.js.
+- TypeScript.
+- A suitable API framework if a backend is needed.
+- PostgreSQL-compatible data architecture.
+- Supabase as a potential low-cost backend option.
+- Redis-compatible caching architecture where justified.
+
+Testing:
+- Vitest.
+- React Testing Library.
+- Playwright.
+
+Code quality:
+- ESLint.
+- Prettier.
+- Strict TypeScript.
+
+Do not install unnecessary dependencies.
+
+Choose compatible, stable package versions.
+
+Before installing packages, verify that their APIs and versions are compatible.
+
+Do not use outdated APIs or deprecated patterns.
+
+Prefer lightweight libraries.
+
+Avoid introducing a large backend simply because it is possible.
+
+The initial application should run without requiring a database or paid subscription.
+
+However, the architecture must allow backend, authentication, persistence, and live data integrations to be added without rewriting the entire application.
+
+# 4. MAIN APPLICATION LAYOUT
+
+Create a sophisticated professional market workspace.
+
+The desktop layout should contain:
+
+TOP NAVIGATION:
+
+- Original platform logo.
+- Global market search.
+- Market selector.
+- Current market status where reliable data exists.
+- Theme selector.
+- Notification center.
+- Settings.
+- User account area.
+
+LEFT NAVIGATION:
+
+- Overview.
+- Charts.
+- Watchlists.
+- Market Screener.
+- Technical Analysis.
+- Heatmaps.
+- Market News.
+- Economic Calendar.
+- Portfolio.
+- Alerts.
+- Settings.
+
+MAIN CONTENT:
+
+Use a responsive workspace that adapts to the selected section.
+
+RIGHT PANEL:
+
+Where space permits, include:
+
+- Selected asset information.
+- Watchlist.
+- Market depth where supported by the data provider.
+- News.
+- Relevant market statistics.
+
+Do not force every panel to remain visible.
+
+Allow users to collapse, expand, resize, and rearrange appropriate workspace panels.
+
+On smaller screens, transform the layout into a carefully designed mobile experience.
+
+Do not simply shrink the desktop interface.
+
+# 5. MARKET OVERVIEW DASHBOARD
+
+Create a comprehensive market overview.
+
+Display relevant market information, including:
+
+- Major indices.
+- Leading stocks.
+- Cryptocurrency market overview.
+- Forex market overview.
+- Commodities.
+- Market gainers.
+- Market losers.
+- Most active assets.
+- Volume leaders.
+- Market capitalization where supported.
+- Market volatility where supported.
+- Market news.
+
+Each metric must display:
+
+- Value.
+- Percentage movement.
+- Absolute movement where available.
+- Relevant timestamp.
+- Data source or freshness information where appropriate.
+
+Use green and red carefully to communicate positive and negative movement.
+
+Do not display fabricated market statistics as genuine information.
+
+When live data is unavailable, use clearly labelled sample data.
+
+Distinguish:
+
+- Live data.
+- Delayed data.
+- Historical data.
+- Cached data.
+- Demonstration data.
+
+Never misrepresent delayed or simulated data as real-time market information.
+
+# 6. ADVANCED INTERACTIVE CHARTING ENGINE
+
+This is one of the most important parts of the application.
+
+Build a sophisticated, highly responsive charting workspace.
+
+Users must be able to select financial instruments and visualize their price history.
+
+Supported chart types:
+
+- Candlestick.
+- Hollow candlestick, if supported.
+- OHLC bars.
+- Line.
+- Area.
+- Baseline.
+- Heikin-Ashi.
+- Histogram.
+- Additional appropriate chart types.
+
+The main candlestick chart must support:
+
+- Interactive zooming.
+- Horizontal panning.
+- Crosshair.
+- Price scale.
+- Time scale.
+- OHLC information.
+- Volume bars.
+- Responsive resizing.
+- Historical data loading.
+- Timeframe switching.
+- Chart synchronization where appropriate.
+- Fullscreen mode.
+- Screenshot/export functionality where appropriate.
+
+Timeframes should include:
+
+- 1 minute.
+- 3 minutes.
+- 5 minutes.
+- 15 minutes.
+- 30 minutes.
+- 1 hour.
+- 2 hours.
+- 4 hours.
+- 1 day.
+- 1 week.
+- 1 month.
+
+Only expose timeframes that the selected data provider and instrument actually support.
+
+Allow custom date ranges where historical data is available.
+
+Display precise timestamps and handle time zones correctly.
+
+Ensure candlestick data follows the correct OHLCV structure.
+
+Validate incoming data.
+
+Never render invalid or incorrectly ordered candles.
+
+Ensure historical candles and streaming updates integrate correctly.
+
+Do not create duplicate candles when new data arrives.
+
+Handle incomplete candles appropriately.
+
+Use efficient rendering techniques.
+
+# 7. TECHNICAL INDICATORS
+
+Implement a comprehensive technical analysis system.
+
+Initial indicators:
+
+TREND INDICATORS:
+- Simple Moving Average (SMA).
+- Exponential Moving Average (EMA).
+- Weighted Moving Average (WMA).
+- Moving Average Convergence Divergence (MACD).
+- Parabolic SAR.
+- Average Directional Index (ADX).
+
+MOMENTUM INDICATORS:
+- Relative Strength Index (RSI).
+- Stochastic Oscillator.
+- Stochastic RSI.
+- Commodity Channel Index (CCI).
+- Rate of Change (ROC).
+- Williams %R.
+
+VOLATILITY INDICATORS:
+- Bollinger Bands.
+- Average True Range (ATR).
+- Keltner Channels.
+- Donchian Channels.
+
+VOLUME INDICATORS:
+- Volume.
+- On-Balance Volume (OBV).
+- Volume Weighted Average Price (VWAP).
+- Accumulation/Distribution.
+- Money Flow Index (MFI).
+
+Support:
+
+- Indicator configuration.
+- Custom periods.
+- Custom colors.
+- Visibility controls.
+- Indicator removal.
+- Multiple indicator instances where supported.
+- Separate indicator panes.
+- Overlay indicators.
+- Indicator parameter validation.
+- Proper chart synchronization.
+
+Implement the mathematical calculations correctly.
+
+Use independently testable calculation modules.
+
+Verify calculations against known test cases.
+
+Do not implement indicators as decorative lines that merely resemble the real indicator.
+
+The numerical calculations must be mathematically correct.
+
+Display indicator values in an organized manner.
+
+# 8. DRAWING AND CHART ANNOTATION TOOLS
+
+Implement practical chart analysis tools.
+
+Include:
+
+- Horizontal lines.
+- Vertical lines.
+- Trend lines.
+- Rays.
+- Rectangles.
+- Channels where feasible.
+- Fibonacci retracement.
+- Fibonacci extension where feasible.
+- Text annotations.
+- Price labels.
+- Measurement tools.
+
+Allow users to:
+
+- Create drawings.
+- Select drawings.
+- Move drawings.
+- Edit drawings.
+- Delete drawings.
+- Hide drawings.
+- Lock drawings.
+- Clear drawings.
+
+Drawings should remain properly positioned when users zoom, pan, or resize charts.
+
+Support persistence through a storage abstraction.
+
+# 9. MULTIPLE CHART WORKSPACE
+
+Create a flexible chart workspace.
+
+Support:
+
+- Single-chart layout.
+- Two-chart layout.
+- Four-chart layout.
+- Additional layouts where performance permits.
+
+Allow users to compare different assets.
+
+Where supported, synchronize:
+
+- Time ranges.
+- Crosshairs.
+- Timeframes.
+- Chart navigation.
+
+Allow users to customize layouts.
+
+Ensure multiple charts do not create unnecessary rendering overhead.
+
+Lazy-load inactive chart panels.
+
+# 10. WATCHLIST MANAGEMENT
+
+Create a complete watchlist feature.
+
+Users should be able to:
+
+- Create watchlists.
+- Rename watchlists.
+- Delete watchlists.
+- Add assets.
+- Remove assets.
+- Reorder assets.
+- Search assets.
+- Organize assets.
+- Create multiple watchlists.
+
+Display:
+
+- Symbol.
+- Asset name.
+- Latest available price.
+- Percentage change.
+- Absolute change.
+- Volume where available.
+- Data freshness.
+
+Include small sparkline visualizations where appropriate.
+
+Allow clicking an asset to open its main chart.
+
+Support persistence through local storage initially, with a clean path to database persistence later.
+
+Avoid losing user data during ordinary application updates.
+
+# 11. MARKET SCREENER
+
+Build a functional market screener.
+
+Allow users to filter instruments using supported data fields.
+
+Possible filters:
+
+- Asset class.
+- Price.
+- Percentage change.
+- Trading volume.
+- Market capitalization.
+- Volatility.
+- RSI.
+- Moving average relationship.
+- Exchange.
+- Sector.
+- Other available metrics.
+
+Provide:
+
+- Sorting.
+- Multiple filters.
+- Filter reset.
+- Search.
+- Saved screener configurations.
+- Clear results.
+- Loading states.
+- Empty states.
+- Error states.
+
+The screener must use actual available data.
+
+Do not display arbitrary hardcoded screener results.
+
+Make filtering logic independently testable.
+
+# 12. PRICE ALERTS AND NOTIFICATIONS
+
+Implement a complete alert configuration interface.
+
+Support:
+
+- Price above threshold.
+- Price below threshold.
+- Percentage movement.
+- Indicator-based conditions where supported.
+- Volume conditions where supported.
+
+Each alert should contain:
+
+- Instrument.
+- Condition.
+- Threshold.
+- Creation timestamp.
+- Expiration if applicable.
+- Enabled/disabled state.
+- Triggered status.
+
+Provide alert history.
+
+Provide in-app notifications.
+
+Provide a notification center.
+
+Important architectural requirement:
+
+A browser-only application cannot reliably monitor price alerts after the user closes the website.
+
+Therefore:
+
+Implement local alerts while the application is active.
+
+Prepare a server-side alert evaluation architecture for future deployment with backend services.
+
+Do not pretend background monitoring works without an actual running backend.
+
+Do not promise email or push notifications without a configured provider.
+
+# 13. MARKET HEATMAPS
+
+Build interactive market heatmaps.
+
+Support relevant views such as:
+
+- Stock market heatmap.
+- Cryptocurrency heatmap.
+- Sector performance.
+- Market capitalization distribution.
+
+Represent movement using an understandable color scale.
+
+Allow users to:
+
+- Change the selected market.
+- Change the time period.
+- Filter by category.
+- Hover to view information.
+- Click an instrument to open its chart.
+
+Use genuine available market data.
+
+Clearly label the source and timestamp.
+
+Do not invent sector relationships or market capitalization figures.
+
+# 14. MARKET NEWS AND ECONOMIC CALENDAR
+
+Create a dedicated market intelligence area.
+
+Market News:
+
+- News headlines.
+- Publication timestamps.
+- Publisher.
+- Relevant asset.
+- Relevant market.
+- Category.
+- External article link.
+
+Economic Calendar:
+
+- Event name.
+- Country or region.
+- Scheduled time.
+- Importance.
+- Previous value.
+- Forecast.
+- Actual value where available.
+
+Support filtering by:
+
+- Date.
+- Importance.
+- Country.
+- Asset class.
+- Category.
+
+Do not fabricate news.
+
+Do not invent economic releases.
+
+Respect source licensing, attribution, and redistribution restrictions.
+
+If news or calendar data is unavailable, show an honest unavailable state or clearly labelled demonstration content.
+
+# 15. ASSET DETAILS AND COMPARISON
+
+Create detailed instrument pages.
+
+Each instrument should have a dedicated overview containing available information.
+
+Possible fields:
+
+- Instrument name.
+- Symbol.
+- Asset class.
+- Exchange.
+- Current or latest available price.
+- Price movement.
+- Historical performance.
+- Trading volume.
+- Market capitalization.
+- High and low.
+- Relevant statistics.
+- News.
+- Related instruments.
+
+Only show fields supported by the selected provider.
+
+Create an asset comparison tool.
+
+Allow users to compare multiple instruments over a selected period.
+
+Use normalized performance charts where appropriate.
+
+Explain the normalization method.
+
+# 16. PORTFOLIO MONITORING
+
+Implement an analytical portfolio module.
+
+This is for tracking and analyzing holdings, not executing trades.
+
+Allow users to create portfolios and add positions.
+
+Include:
+
+- Asset.
+- Quantity.
+- Average purchase price.
+- Purchase date.
+- Current or latest available price.
+- Position value.
+- Unrealized profit/loss.
+- Percentage return.
+- Asset allocation.
+- Portfolio performance.
+
+Use mathematically correct calculations.
+
+Allow manual entries.
+
+Support transaction history where appropriate.
+
+Clearly distinguish manually entered information from imported market data.
+
+Do not expose sensitive financial information publicly.
+
+Initially use local persistence with an architecture that can later migrate to secure authenticated storage.
+
+Never assume that localStorage is a secure location for sensitive financial information.
+
+# 17. ADVANCED ANALYTICS
+
+Introduce a professional analytical workspace.
+
+Potential features:
+
+- Multi-asset performance comparison.
+- Volatility analysis.
+- Moving average analysis.
+- Correlation analysis.
+- Relative strength comparison.
+- Volume analysis.
+- Historical return analysis.
+- Drawdown analysis.
+- Asset allocation analysis.
+- Risk metrics where mathematically supported.
+
+Use correct mathematical formulas.
+
+Document assumptions.
+
+Handle missing data.
+
+Avoid presenting incomplete statistical results as reliable conclusions.
+
+Where calculations require sufficient historical observations, communicate the limitations.
+
+Provide understandable explanations of metrics.
+
+# 18. MARKET DATA INTEGRATION
+
+THIS IS A CRITICAL REQUIREMENT.
+
+The application must be architected around real financial market data.
+
+Do not confuse a visually impressive chart with an actual financial chart.
+
+Investigate available data providers and determine which integrations are suitable.
+
+Potential providers to evaluate include:
+
+- Twelve Data.
+- Finnhub.
+- Alpha Vantage.
+- Financial Modeling Prep.
+- Polygon.
+- CoinGecko.
+- Other legitimate financial data providers.
+
+These are candidates to evaluate, not assumed free or universally available integrations.
+
+Compare providers based on:
+
+- Supported markets.
+- Historical data.
+- Live data availability.
+- WebSocket support.
+- API limits.
+- Free-tier restrictions.
+- Commercial licensing.
+- Data redistribution rights.
+- Pricing.
+- Reliability.
+- Geographic restrictions.
+- Attribution requirements.
+
+IMPORTANT:
+
+Before requiring an API key, explain:
+
+1. Why the API is needed.
+2. Which features depend on it.
+3. Whether it has a free tier.
+4. Its limitations.
+5. Whether it requires payment.
+6. Whether a backend is required.
+7. Whether an alternative exists.
+
+Ask me for approval before assuming that I have an account, paid subscription, or API key.
+
+Do not request API secrets in ordinary frontend source code.
+
+## Data Provider Architecture
+
+Create a provider abstraction.
+
+The rest of the application must not depend directly on one vendor's response format.
+
+Normalize provider responses into a consistent internal data model.
+
+Create adapters for:
+
+- Historical price data.
+- Latest prices.
+- Streaming price updates.
+- Instrument search.
+- Market metadata.
+- News.
+- Economic calendar.
+- Other supported data.
+
+Use TypeScript interfaces for all provider contracts.
+
+Create a provider selection mechanism.
+
+Allow another provider to be added without rewriting chart components.
+
+## Real-Time Data
+
+Use WebSockets where the provider supports them and where the feature justifies them.
+
+Implement:
+
+- Connection status.
+- Reconnection.
+- Exponential backoff.
+- Subscription management.
+- Unsubscription.
+- Heartbeat handling where appropriate.
+- Message validation.
+- Duplicate event prevention.
+- Rate-limit handling.
+- Stale-data detection.
+
+Do not create fake real-time updates.
+
+If no real-time provider is configured, display historical or demonstration data with explicit labels.
+
+## Data Caching
+
+Implement an appropriate caching strategy.
+
+Use in-memory caching for temporary application data.
+
+Use browser caching where appropriate.
+
+Prepare server-side caching for future backend deployment.
+
+Respect provider rate limits.
+
+Do not request identical market data repeatedly without reason.
+
+Avoid storing unnecessary historical data in browser storage.
+
+# 19. BACKEND, DATABASE, AUTHENTICATION AND STORAGE READINESS
+
+Build the frontend so it can operate independently at first.
+
+However, design the application as a future full-stack product.
+
+Do not tightly couple features to localStorage.
+
+Create abstract interfaces for:
+
+- Authentication.
+- User profiles.
+- Watchlists.
+- Saved charts.
+- Drawings.
+- Alerts.
+- Portfolio data.
+- User preferences.
+- Workspace configurations.
+
+Implement local adapters where appropriate.
+
+Prepare backend adapters.
+
+Recommended future backend option:
+
+Supabase with PostgreSQL and Supabase Auth, subject to suitability and approval.
+
+Potential future services:
+
+- User authentication.
+- Google sign-in.
+- Email/password authentication.
+- Secure user sessions.
+- Database persistence.
+- Cloud synchronization.
+- User-specific watchlists.
+- Saved chart configurations.
+- Alerts.
+- Portfolio records.
+- User settings.
+
+Use a clean repository/service architecture.
+
+Do not make the application require authentication simply to explore the market dashboard.
+
+The initial application must remain usable without signing in.
+
+When authentication is added, users should be able to access public market information without creating an account.
+
+Implement appropriate loading, signed-out, signed-in, and error states.
+
+## Storage Architecture
+
+Use an abstraction layer.
+
+Separate:
+
+- Temporary application state.
+- User preferences.
+- Non-sensitive workspace preferences.
+- User-specific persistent information.
+- Sensitive information.
+
+Do not store API secrets in browser storage.
+
+Do not treat localStorage as secure storage.
+
+Use schema versioning and migrations for persistent user data.
+
+Handle storage failures gracefully.
+
+# 20. FINANCIAL DATA ACCURACY
+
+Accuracy is essential.
+
+Every numerical value must be calculated or retrieved correctly.
+
+Implement proper validation for:
+
+- OHLCV data.
+- Prices.
+- Volumes.
+- Timestamps.
+- Currency.
+- Asset identifiers.
+- Percentage calculations.
+- Technical indicators.
+
+Avoid floating-point rounding errors where financial calculations require precision.
+
+Use appropriate decimal arithmetic for monetary calculations.
+
+Clearly distinguish:
+
+- Exchange timestamps.
+- UTC timestamps.
+- Local display times.
+
+Do not mix currencies without explicit conversion.
+
+Do not compare assets using incompatible units.
+
+Handle market closures, weekends, holidays, and missing data correctly where supported.
+
+Never silently replace missing market data with invented values.
+
+# 21. SECURITY — HIGHEST PRIORITY
+
+Treat security as a fundamental requirement.
+
+The application must be designed to minimize vulnerabilities and protect user information.
+
+## Frontend Security
+
+- Never expose private API keys.
+- Never expose database service-role keys.
+- Never expose secret tokens.
+- Never place passwords in source code.
+- Never commit .env files.
+- Never use unsafe HTML rendering.
+- Validate external URLs.
+- Sanitize untrusted content.
+- Avoid unnecessary third-party scripts.
+- Use secure dependency versions.
+- Audit dependencies.
+- Avoid unnecessary browser permissions.
+- Do not collect unnecessary personal information.
+
+## Backend Security
+
+If a backend is implemented:
+
+- Validate all incoming requests.
+- Authenticate protected endpoints.
+- Authorize every user-specific operation.
+- Enforce server-side ownership checks.
+- Apply rate limiting.
+- Use secure sessions.
+- Protect against injection attacks.
+- Prevent insecure direct object references.
+- Validate data with schemas.
+- Restrict CORS appropriately.
+- Use secure cookies where applicable.
+- Avoid leaking stack traces.
+- Log security events safely.
+- Protect against abuse.
+
+If Supabase is used:
+
+- Enable Row Level Security.
+- Create explicit access policies.
+- Ensure users can only access their own private records.
+- Never expose service-role credentials.
+- Use the public anonymous key only as intended.
+- Verify policies with tests.
+
+## API Security
+
+Financial data provider keys must be protected.
+
+If a provider requires secret credentials:
+
+Use a server-side integration or serverless proxy.
+
+Do not put private API keys in VITE_ environment variables.
+
+Remember that Vite frontend environment variables are exposed in the built frontend.
+
+Keep private environment variables exclusively in the server environment.
+
+Implement appropriate security headers.
+
+Use a realistic Content Security Policy.
+
+Do not break legitimate chart, font, or data connections.
+
+# 22. PERFORMANCE AND LIGHTWEIGHT ENGINEERING
+
+I want this application to be exceptionally fast.
+
+Do not confuse professional functionality with excessive code, dependencies, or visual complexity.
+
+Build the lightest architecture that can reliably support the required functionality.
+
+Prioritize:
+
+- Small initial JavaScript bundle.
+- Lazy loading.
+- Code splitting.
+- Dynamic imports.
+- Efficient chart rendering.
+- Virtualized long lists.
+- Memoization where useful.
+- Efficient state management.
+- Proper caching.
+- Debounced search.
+- Throttled high-frequency interactions.
+- Efficient WebSocket updates.
+- Minimal re-renders.
+- Optimized SVGs.
+- Compressed assets.
+- Tree shaking.
+- Proper dependency management.
+
+Avoid:
+
+- Excessive UI libraries.
+- Unnecessary animation packages.
+- Huge icon libraries.
+- Repeated API requests.
+- Excessive DOM elements.
+- Unnecessary background polling.
+- Large unnecessary datasets.
+- Unbounded event subscriptions.
+- Memory leaks.
+- Unnecessary chart redraws.
+
+Do not update the entire application when one market price changes.
+
+Update only the components that depend on that information.
+
+Use efficient data structures.
+
+Ensure chart rendering remains responsive when data updates frequently.
+
+Use realistic performance profiling.
+
+Measure the actual production build.
+
+Aim for excellent Core Web Vitals.
+
+Do not sacrifice usability to achieve artificial benchmark scores.
+
+# 23. RESPONSIVENESS
+
+Support:
+
+- Large desktop screens.
+- Standard desktop screens.
+- Laptops.
+- Tablets.
+- Smartphones.
+
+Desktop should offer the complete professional workstation experience.
+
+Tablet should provide adaptive panels and accessible chart controls.
+
+Mobile should provide a purposefully redesigned experience with:
+
+- Compact navigation.
+- Responsive charts.
+- Readable market information.
+- Collapsible panels.
+- Touch-friendly chart interactions.
+- Accessible toolbars.
+- Appropriate bottom navigation where useful.
+
+Ensure charts resize correctly.
+
+Ensure watchlists remain usable.
+
+Ensure no controls overlap.
+
+Test narrow viewports and landscape orientation.
+
+# 24. USER EXPERIENCE
+
+Every feature must be understandable.
+
+Implement:
+
+- Useful onboarding.
+- Clear navigation.
+- Tooltips.
+- Contextual explanations.
+- Search suggestions.
+- Empty states.
+- Loading skeletons.
+- Error states.
+- Confirmation dialogs.
+- Undo where appropriate.
+- Clear success feedback.
+
+Do not overwhelm beginners.
+
+Provide progressive disclosure for advanced features.
+
+Use clear financial terminology.
+
+Provide short explanations for technical indicators.
+
+Never make critical information difficult to find.
+
+All visible controls must work.
+
+No decorative buttons pretending to be functional features.
+
+# 25. SEARCH AND INSTRUMENT DISCOVERY
+
+Implement global instrument search.
+
+Users should be able to search by:
+
+- Symbol.
+- Instrument name.
+- Exchange.
+- Asset class.
+- Other provider-supported identifiers.
+
+Support:
+
+- Keyboard navigation.
+- Search suggestions.
+- Recent searches.
+- Search loading states.
+- Empty results.
+- Error handling.
+
+Avoid making API requests on every keystroke.
+
+Debounce searches.
+
+Cache appropriate results.
+
+Do not fabricate instrument search results.
+
+# 26. FINANCIAL RESPONSIBILITY AND DISCLAIMERS
+
+This is an analytical information platform, not a financial advisory service or brokerage.
+
+Display an appropriate disclaimer.
+
+Do not promise investment returns.
+
+Do not generate misleading buy/sell recommendations.
+
+Do not imply that technical indicators guarantee future performance.
+
+Clearly label analytical signals as indicators or educational interpretations rather than guaranteed predictions.
+
+Do not execute trades.
+
+Do not request brokerage passwords or trading account credentials.
+
+If future trading integrations are ever introduced, they must be treated as a separate, explicitly authorized, legally reviewed project.
+
+# 27. SEO, METADATA AND DISCOVERABILITY
+
+Implement appropriate metadata.
+
+Include:
+
+- Page titles.
+- Meta descriptions.
+- Open Graph metadata.
+- Favicon.
+- Robots configuration.
+- Sitemap where applicable.
+- Semantic HTML.
+- Accessible content.
+- Proper heading structure.
+
+Ensure public landing and informational pages are discoverable.
+
+Private workspaces should not expose personal user information to search engines.
+
+# 28. ERROR HANDLING AND RELIABILITY
+
+Build proper error handling throughout.
+
+Handle:
+
+- API failures.
+- Network disconnections.
+- WebSocket disconnections.
+- Rate limits.
+- Invalid data.
+- Missing data.
+- Storage failures.
+- Invalid symbols.
+- Chart initialization failures.
+- Authentication failures.
+- Invalid user input.
+- Missing environment variables.
+
+Provide understandable error messages.
+
+Implement retry mechanisms where appropriate.
+
+Do not retry endlessly.
+
+Prevent duplicate requests.
+
+Provide graceful fallbacks.
+
+Do not silently conceal critical errors.
+
+# 29. FILE STRUCTURE
+
+Keep the codebase clean, understandable, and reasonably compact.
+
+Do not create hundreds of unnecessary files.
+
+Do not place everything in App.tsx.
+
+Use clear separation of concerns.
+
+Suggested structure:
+
+marketpulse/
+  public/
+    favicon.svg
+    icons/
+
+  src/
+    app/
+      App.tsx
+      router.tsx
+      providers/
+
+    components/
+      ui/
+      layout/
+      charts/
+      tables/
+      feedback/
+
+    features/
+      overview/
+      charts/
+      watchlists/
+      screener/
+      alerts/
+      heatmaps/
+      news/
+      calendar/
+      portfolio/
+      analytics/
+      settings/
+
+    services/
+      market-data/
+      storage/
+      auth/
+      api/
+
+    stores/
+    hooks/
+    utils/
+    types/
+    config/
+    styles/
+
+    main.tsx
+
+  server/
+    src/
+      routes/
+      services/
+      middleware/
+      providers/
+      config/
+
+  tests/
+
+  .env.example
+  .gitignore
+  README.md
+  LICENSE
+  package.json
+  tsconfig.json
+  vite.config.ts
+  eslint.config.js
+
+This is a suggested architecture, not a requirement to create empty files.
+
+Only create files that have a real purpose.
+
+If a backend is not needed for the initial release, do not force deployment of an unused server.
+
+Keep backend-ready interfaces and integration documentation.
+
+Use sensible package scripts.
+
+# 30. LOCAL DEVELOPMENT AND VS CODE
+
+This is extremely important.
+
+I must be able to download or clone the project, open it in Visual Studio Code, install dependencies, and start working immediately.
+
+Provide a straightforward setup.
+
+The README must explain:
+
+- Required software.
+- Supported Node.js version.
+- Installation.
+- Dependency setup.
+- Development startup.
+- Production build.
+- Production preview.
+- Testing.
+- Linting.
+- Type checking.
+- Environment variables.
+- Market data provider setup.
+- Backend setup when applicable.
+- Deployment.
+- Troubleshooting.
+
+Use straightforward commands.
+
+For example:
+
+npm install
+
+npm run dev
+
+npm run build
+
+npm run preview
+
+npm run lint
+
+npm run typecheck
+
+npm run test
+
+Ensure the actual scripts match the commands documented.
+
+The project must start without API credentials in demonstration mode.
+
+Do not require unnecessary manual configuration.
+
+# 31. GITHUB READINESS
+
+The project must be ready for GitHub.
+
+Include:
+
+- Comprehensive README.md.
+- Appropriate .gitignore.
+- LICENSE.
+- .env.example.
+- Clean project structure.
+- Installation instructions.
+- Feature documentation.
+- Architecture documentation.
+- API integration instructions.
+- Security documentation.
+- Deployment instructions.
+
+Do not commit:
+
+- .env files.
+- API secrets.
+- Private tokens.
+- Database credentials.
+- Personal information.
+- Build artifacts unnecessarily.
+- Large unnecessary files.
+
+Ensure the project can be cloned and run by another developer.
+
+# 32. VERCEL AND NETLIFY DEPLOYMENT
+
+Make deployment as straightforward as possible.
+
+The frontend must be deployable to Vercel and Netlify.
+
+Support static frontend deployment when backend functionality is not required.
+
+If server-side functions are required, implement deployment-compatible adapters for the selected platform.
+
+Do not assume that Vercel serverless functions and Netlify functions are identical.
+
+Keep platform-specific code isolated.
+
+Configure:
+
+- Production build.
+- Correct routing.
+- Environment variables.
+- Asset paths.
+- Security headers.
+- Caching.
+- Compression.
+- Error handling.
+
+Include configuration files only when needed.
+
+Document both deployment procedures.
+
+Test the production build locally.
+
+Ensure direct navigation to application routes works after deployment.
+
+Never expose server-only secrets through frontend build variables.
+
+# 33. TESTING REQUIREMENTS
+
+Do not consider the application complete merely because it compiles.
+
+Test actual functionality.
+
+Implement tests for:
+
+- Financial calculations.
+- Technical indicators.
+- OHLCV validation.
+- Time conversions.
+- Percentage calculations.
+- Watchlist management.
+- Search.
+- Filters.
+- Portfolio calculations.
+- Storage adapters.
+- Provider adapters.
+- Chart data transformations.
+- Alert conditions.
+- Authentication interfaces where implemented.
+
+Browser tests should verify:
+
+- Application startup.
+- Navigation.
+- Chart rendering.
+- Chart controls.
+- Watchlist operations.
+- Asset search.
+- Timeframe selection.
+- Theme changes.
+- Responsive layouts.
+- Error states.
+- Demo mode.
+- Production routing.
+
+Test on desktop and mobile viewports.
+
+Run all applicable checks.
+
+Fix all discovered errors.
+
+Do not disable TypeScript checks to hide problems.
+
+Do not use excessive any types.
+
+Do not claim tests passed unless they were actually executed.
+
+# 34. DOCUMENTATION
+
+Create an exceptionally detailed README.
+
+Include:
+
+1. Project overview.
+2. Screenshots section with placeholders for genuine screenshots.
+3. Feature list.
+4. Technology stack.
+5. Architecture.
+6. Folder structure.
+7. Prerequisites.
+8. Installation.
+9. Local startup.
+10. Development workflow.
+11. Market data architecture.
+12. API provider configuration.
+13. Demonstration mode.
+14. Environment variables.
+15. Authentication readiness.
+16. Database readiness.
+17. Storage architecture.
+18. Security practices.
+19. Testing.
+20. Production build.
+21. Vercel deployment.
+22. Netlify deployment.
+23. GitHub workflow.
+24. Troubleshooting.
+25. Known limitations.
+26. Future development possibilities.
+27. License.
+
+Do not write documentation that claims features exist when they do not.
+
+# 35. IMPLEMENTATION EXPECTATIONS
+
+Build the actual complete application.
+
+Do not stop after generating a design proposal.
+
+Do not return a long explanation instead of code.
+
+Do not create a screenshot-only prototype.
+
+Do not implement just the dashboard and ignore the other sections.
+
+Do not create empty pages that pretend to be completed features.
+
+Do not make buttons that have no functionality.
+
+Do not use hardcoded fake prices as real market data.
+
+Do not hardcode user information, API credentials, watchlists, or portfolio records.
+
+Use centralized configuration and data models.
+
+Hardcoded static design constants are acceptable where appropriate, but application data and secrets must not be embedded throughout the components.
+
+All configurable content should be maintained in suitable configuration or data sources.
+
+Build genuine functionality wherever possible.
+
+Where an external service is required, implement its integration interface and a working fallback.
+
+Where a paid service is required, explain it and ask for approval.
+
+# 36. DEVELOPMENT AND EXECUTION INSTRUCTIONS
+
+I am asking you to build the entire project using this single master instruction.
+
+Do not stop after Phase 1 and ask for approval to continue.
+
+Do not divide the actual implementation into separate approval-dependent development stages.
+
+You must plan and execute the complete application in one continuous development effort, using sensible internal milestones.
+
+Take as much time as necessary.
+
+Reason carefully before writing code.
+
+Inspect your implementation.
+
+Run checks.
+
+Fix issues.
+
+Recheck the affected functionality.
+
+Repeat this process until the application is as complete and reliable as your available environment permits.
+
+If your environment has limitations, clearly explain them rather than pretending they do not exist.
+
+Do not generate a massive amount of code without validating it.
+
+Do not overwrite working files unnecessarily.
+
+Do not leave unfinished imports.
+
+Do not reference nonexistent files.
+
+Do not introduce incompatible package versions.
+
+Do not leave incomplete functions.
+
+Do not use fake success messages.
+
+Do not leave console errors.
+
+Do not ignore TypeScript errors.
+
+Do not conceal runtime failures.
+
+Use professional coding standards.
+
+Write clean, readable, strongly typed, modular, well-documented code.
+
+Keep comments useful and meaningful.
+
+Avoid unnecessary abstractions.
+
+Avoid overengineering.
+
+Make the code understandable enough that another developer can maintain it.
+
+# 37. FINAL ACCEPTANCE CRITERIA
+
+The finished product must satisfy the following:
+
+- A complete, original financial analytics interface.
+- Professional market overview.
+- Functional interactive charts.
+- Correct candlestick rendering.
+- Working technical indicators.
+- Working chart controls.
+- Working watchlists.
+- Functional market screener.
+- Functional alert configuration.
+- Interactive heatmaps where data permits.
+- Market news integration where available.
+- Economic calendar integration where available.
+- Asset details.
+- Asset comparison.
+- Portfolio tracking.
+- Analytics.
+- Clearly labelled demonstration mode.
+- Real market data integration architecture.
+- Backend-ready architecture.
+- Authentication-ready architecture.
+- Storage-ready architecture.
+- Strong security practices.
+- Responsive desktop and mobile layouts.
+- Lightweight performance.
+- Error handling.
+- Automated tests.
+- Complete README.
+- GitHub readiness.
+- VS Code compatibility.
+- Local development compatibility.
+- Vercel deployment readiness.
+- Netlify deployment readiness.
+
+No known critical functionality should remain broken at completion.
+
+# 38. YOUR FIRST ACTION
+
+Before generating code, inspect the requirements and independently determine the most suitable implementation.
+
+Pay particular attention to market data providers, licensing, technical charting capabilities, the difference between live and demonstration data, and the feasibility of implementing the full application without paid services.
+
+If you have access to external research, investigate current package documentation and provider capabilities before selecting dependencies.
+
+Identify whether any API keys, accounts, or external services are genuinely needed.
+
+Ask me only for credentials or decisions that cannot reasonably be made without my input.
+
+Do not block the entire project while waiting for them.
+
+Implement everything that can be implemented independently.
+
+If credentials are not provided, the application must still start and work in a clearly labelled demonstration environment.
+
+Then build the complete application.
+
+# FINAL DIRECTIVE
+
+I want the result to be extraordinary.
+
+Do not give me an ordinary finance dashboard.
+
+Build a serious, premium, professional-grade financial analytics platform with the depth, responsiveness, and reliability expected from modern financial software.
+
+Make it visually exceptional without sacrificing clarity.
+
+Make it powerful without making it unnecessarily complicated.
+
+Make it lightweight without removing important capabilities.
+
+Make it secure by design.
+
+Make it easy to maintain.
+
+Make it easy to extend.
+
+Make it easy to deploy.
+
+Make it genuinely functional.
+
+Use your best professional judgment throughout the entire project.
+
+I would rather receive a carefully engineered, fully working product than an enormous codebase full of incomplete features.
+
+Build the best possible version of this application with the tools, resources, and capabilities available to you.
+
+Do not stop at the appearance.
+
+Deliver the actual software.

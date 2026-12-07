@@ -1,0 +1,6 @@
+{
+  "name": "MARKETPULSE",
+  "description": "Professional-grade financial market analytics platform with interactive Lightweight Charts, 21+ technical indicators, multi-asset screener, portfolio analytics, and backend-ready provider architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
